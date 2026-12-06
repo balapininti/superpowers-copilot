@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+package-lock.json
+# Design notes from the original 5.0.7 port; kept locally only
+docs/

@@ -1,0 +1,7 @@
+{
+  "name": "superpowers",
+  "description": "Superpowers skills for GitHub Copilot CLI: brainstorming, planning, TDD, debugging, subagent-driven development and review. No MCP; web access through headless Microsoft Edge.",
+  "version": "7.0.2",
+  "skills": "skills/",
+  "hooks": "hooks/hooks.json"
+}

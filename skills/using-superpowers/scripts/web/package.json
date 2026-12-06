@@ -1,0 +1,9 @@
+{
+  "name": "superpowers-copilot-web",
+  "private": true,
+  "type": "module",
+  "description": "Headless Microsoft Edge web search and page reader for Copilot CLI (no MCP)",
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
